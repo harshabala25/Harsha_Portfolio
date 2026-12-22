@@ -8,15 +8,12 @@
       content="Harshavardhan Bala: UT Dallas CS student building full-stack applications and autonomous systems."
     />
     <title>Harshavardhan Bala</title>
-    <script>
-      // Set the theme before first paint so there is no flash.
-      // Saved choice wins; otherwise follow the OS setting.
-      (function () {
-        var saved = localStorage.getItem('theme')
-        var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
-        document.documentElement.classList.toggle('dark', dark)
-      })()
-    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
   </head>
   <body>
     <div id="root"></div>
