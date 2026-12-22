@@ -6,18 +6,22 @@ interface SectionProps {
   children: ReactNode
 }
 
-// A titled block with a 1px hairline divider on top.
+// Editorial 2-column grid: heading on the left (1/4), content on the right (3/4).
+// On phones the two columns stack. A 1px hairline divides each section.
 export default function Section({ id, title, children }: SectionProps) {
   return (
     <section
       id={id}
       aria-labelledby={`${id}-title`}
-      className="border-t border-neutral-200 py-12 dark:border-neutral-800"
+      className="scroll-mt-14 border-t border-neutral-200 py-20 md:flex md:gap-8"
     >
-      <h2 id={`${id}-title`} className="mb-8 text-sm font-medium uppercase tracking-widest text-neutral-600 dark:text-neutral-400">
+      <h2
+        id={`${id}-title`}
+        className="mb-8 text-sm font-semibold uppercase tracking-widest text-neutral-600 md:sticky md:top-24 md:mb-0 md:w-1/4 md:self-start"
+      >
         {title}
       </h2>
-      {children}
+      <div className="md:w-3/4">{children}</div>
     </section>
   )
 }
